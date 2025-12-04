@@ -1,0 +1,7 @@
+# Don't track data files
+data/**/*.jld2
+data/**/*.h5
+
+.DS_Store
+.vscode
+.ipynb_checkpoints
